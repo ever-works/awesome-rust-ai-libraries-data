@@ -1,0 +1,58 @@
+name: Forgetless
+description: MIT-licensed Rust crate for LLM context management. Given a token
+  limit, it chunks text, code, PDFs and images, removes duplicates, scores
+  chunks with local embeddings and returns the highest-priority content that
+  fits.
+source_url: https://github.com/pzzaworks/forgetless
+category: LLM Tools
+tags:
+  - open-source
+  - rust
+  - llm
+  - context-management
+  - embeddings
+  - tokenization
+markdown: >
+  ## Overview
+
+
+  Forgetless is a Rust library (crate `forgetless`) for context management in
+  LLM applications. Given a token limit, it chunks text, code, PDFs and images,
+  removes duplicate chunks, counts tokens with tiktoken-rs and returns the
+  highest-priority content that fits.
+
+
+  ## Features
+
+
+  - Chunking of text, code, PDFs and images
+
+  - Duplicate chunk removal
+
+  - Token counting with tiktoken-rs
+
+  - Relevance scoring with local embeddings (fastembed) and an optional local
+  model through mistral.rs
+
+  - Caller-set priority levels and a relevance query
+
+  - Optional `server` feature with an axum HTTP API
+
+  - Optional `metal` and `cuda` features for GPU acceleration
+
+
+  ## Links
+
+
+  - Repository: <https://github.com/pzzaworks/forgetless>
+
+  - Docs: <https://forgetless.org>
+
+  - Crate: <https://crates.io/crates/forgetless>
+
+
+  ## Licensing
+
+
+  Open-source under the MIT license.
+updated_at: 2026-12-11 09:40
