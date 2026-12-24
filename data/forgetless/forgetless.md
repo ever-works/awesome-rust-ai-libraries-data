@@ -15,7 +15,7 @@ Forgetless is a Rust library (crate `forgetless`) for context management in LLM 
 ## Links
 
 - Repository: <https://github.com/pzzaworks/forgetless>
-- Docs: <https://forgetless.org>
+- Docs: <https://forgetless.pzza.works>
 - Crate: <https://crates.io/crates/forgetless>
 
 ## Licensing
